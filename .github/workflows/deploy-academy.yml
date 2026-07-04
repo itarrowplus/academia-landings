@@ -1,0 +1,16 @@
+name: Deploy Academy on Landing Page Update
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  trigger-vercel-deploy:
+    name: Trigger Vercel Rebuild
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel Deploy Hook
+        run: |
+          curl -s -o /dev/null -w "%{http_code}" -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"
+          echo " — Deploy triggered successfully"

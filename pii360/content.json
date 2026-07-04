@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "template": "pii360",
+    "title": "PII360 — Programa de Investimento Imobiliário"
+  },
+  "theme": {
+    "primaryColor": "#F5A623",
+    "bgDark": "#0D0D0D",
+    "bgLight": "#FFFFFF",
+    "darkCard": "#1A1A1A",
+    "darkCardBorder": "#2A2A2A"
+  },
+  "logo": "assets/logo.png",
+  "hero": {
+    "headline": "Compre o seu primeiro imóvel para investimento nos próximos 360 dias com segurança, aplicando a minha fórmula passo por passo e com acompanhamento pessoal",
+    "subheadline": "Mesmo que nunca tenha investido, ou já tenha investido mas queira recomeçar com o processo certo",
+    "videoUrl": null,
+    "videoThumbnail": "assets/video-thumbnail.jpg",
+    "ctaLabel": "Quero entrar na fórmula",
+    "stats": [
+      { "value": "10.000+", "label": "Alunos na ArrowPlus" },
+      { "value": "Acesso: 360 dias", "label": "Com acompanhamento" }
+    ]
+  },
+  "whatIs": {
+    "title": "O que é o PII360?",
+    "points": [
+      "É uma formação 100% online, certificada DGERT, de cerca de um ano (360 dias), em formato de programa, que lhe entrega tudo o que precisa para investir em imobiliário com <b>segurança</b> e <b>método</b>.",
+      "É um programa — ou seja, uma <b>formação com acompanhamento</b> — no qual, ao longo de um ano, terá a certeza que fará os seus investimentos imobiliários com a minha ajuda pessoal e a ajuda da equipa da ArrowPlus."
+    ],
+    "quote": "E é o meu \"blueprint\", a minha fórmula, passo por passo, para você fazer copy-paste nos seus investimentos imobiliários!"
+  },
+  "whatContains": {
+    "title": "O que contém?",
+    "items": [
+      {
+        "title": "Investimento Imobiliário Nível 1",
+        "desc": "A Fórmula — curso completo em vídeo"
+      },
+      {
+        "title": "Advisor Pessoal",
+        "desc": "Um membro da nossa equipa treinado pelo Dr. Artur Mariano"
+      },
+      {
+        "title": "Sessões Mensais ao Vivo",
+        "desc": "Na última semana de cada mês, para tirar dúvidas no processo"
+      },
+      {
+        "title": "Aulas Específicas",
+        "desc": "Vídeos suplementares sobre temas específicos, calculadoras e minutas de contratos"
+      }
+    ]
+  },
+  "curriculum": {
+    "title": "O Nível 1 (incluído no PII360) em detalhe",
+    "modules": [
+      {
+        "number": "Módulo 1",
+        "title": "PLANO",
+        "lessons": [
+          { "title": "Aula 1.1 Terminologia Imobiliária", "duration": "23 min." },
+          { "title": "Aula 1.2 Tipos de Imóveis: vantagens e desvantagens", "duration": "38 min." },
+          { "title": "Aula 1.3 Impostos no Imobiliário em Portugal", "duration": "32 min." },
+          { "title": "Aula 1.4 Estratégias de Investimentos Imobiliários", "duration": "32 min." },
+          { "title": "Aula 1.5 Plano para Investir em Imobiliário", "duration": "46 min." }
+        ]
+      },
+      {
+        "number": "Módulo 2",
+        "title": "PESQUISA",
+        "lessons": [
+          { "title": "Aula 2.1 Procura de Imóveis na Prática", "duration": "46 min." },
+          { "title": "Aula 2.2 Métodos de Avaliação de Imóveis e Rentabilidades", "duration": "55 min." },
+          { "title": "Aula 2.3 Análise de Negócios na Prática (com exemplos)", "duration": "48 min." },
+          { "title": "Aula 2.4 Procurar e Negociar Imóveis", "duration": "25 min." }
+        ]
+      },
+      {
+        "number": "Módulo 3",
+        "title": "AQUISIÇÃO",
+        "lessons": [
+          { "title": "Aula 3.1 Visitas a Imóveis", "duration": "58 min." },
+          { "title": "Aula 3.2 Parte Documental do Imóvel", "duration": "21 min." },
+          { "title": "Aula 3.3 Financiamento 101", "duration": "49 min." },
+          { "title": "Aula 3.4 Financiamento com Sócios (propostas e modelos)", "duration": "39 min." },
+          { "title": "Aula 3.5 CPCV (como comprador)", "duration": "86 min." },
+          { "title": "Aula 3.6 CCV (Escritura/DPA) — passo por passo", "duration": "78 min." },
+          { "title": "Aula 3.7 Remodelações", "duration": "28 min." }
+        ]
+      },
+      {
+        "number": "Módulo 4",
+        "title": "RENTABILIZAÇÃO",
+        "lessons": [
+          { "title": "Aula 4.1 Vender, Arrendar ou Alugar Imóveis", "duration": "15 min." },
+          { "title": "Aula 4.2 Contratos de Arrendamento", "duration": "60 min." },
+          { "title": "Aula 4.3 CPCV (como vendedor)", "duration": "28 min." }
+        ]
+      }
+    ]
+  },
+  "forWho": {
+    "title": "O Programa PII360 é para si?",
+    "yes": [
+      "Quer começar a investir sem complicações e sem sair de casa",
+      "Valoriza estrutura, método e decisões racionais",
+      "Tem pouco tempo e não quer estudar tudo do zero",
+      "Quer ter critério ao investir e não \"arriscar para ver o que dá\"",
+      "Quer começar a investir rapidamente"
+    ],
+    "no": [
+      "Procura ganhos rápidos ou promessas fáceis",
+      "Toma decisões financeiras por impulso",
+      "Não está disposto a aprender o mínimo para decidir bem",
+      "Procura adrenalina, não método",
+      "Prefere apostar a investir com critério"
+    ]
+  },
+  "outcomes": {
+    "title": "Quem será você depois do PII360?",
+    "items": [
+      { "highlight": "plano sólido", "rest": "para investir em imobiliário" },
+      { "highlight": "investir autonomamente", "rest": "" },
+      { "highlight": "onde encontrar e como avaliar negócios", "rest": "imobiliários" },
+      { "highlight": "primeiro ou primeiros imóveis", "rest": "(se hoje está no zero)" },
+      { "highlight": "aumentar a rentabilidade e o portfólio", "rest": "que tem hoje (se já investiu)" }
+    ],
+    "promise": "A nossa promessa é clara: vai ter todas as ferramentas para investir em imobiliário em Portugal, com um <b>plano claro</b> e <b>método seguro</b>, durante os 360 dias do programa!"
+  },
+  "costOfNotStarting": {
+    "title": "Quanto custa não começar?",
+    "items": [
+      {
+        "icon": "🕐",
+        "title": "Um ano de indecisão",
+        "desc": "Custa tempo e fica mais pobre por causa da inflação"
+      },
+      {
+        "icon": "📉",
+        "title": "Um erro básico ao investir",
+        "desc": "Pode custar centenas ou milhares de euros"
+      },
+      {
+        "icon": "⚠️",
+        "title": "Informação errada",
+        "desc": "Pode custar dezenas de milhares de euros num único negócio mal feito"
+      }
+    ],
+    "tagline": "O PII360 existe para evitar tudo isso."
+  },
+  "bio": {
+    "name": "Artur Mariano",
+    "photo": "assets/artur-mariano.jpg",
+    "paragraphs": [
+      "Comprei o meu primeiro imóvel com pouco mais de 20 anos. Hoje, mais de 15 anos depois, já reabilitei centenas de imóveis e geri obras que totalizam vários milhões de euros em Portugal.",
+      "Ao longo desse percurso — e ao ensinar mais de 10 mil alunos na ArrowPlus — percebi uma coisa que mudou completamente a forma como ensino:",
+      "A maioria das pessoas não falha no imobiliário por falta de inteligência — falha por falta de método claro e por nunca ter, ao lado, alguém a dizer <i>\"compra este, não compres aquele\"</i> no momento exacto da decisão.",
+      "<b>Um curso pré-gravado sozinho, por mais completo que seja, não resolve isso.</b>",
+      "<mark>Foi por isso que criei o PII360:</mark> um programa de 12 meses para o levar do ponto \"ainda não comprei nada\" ao ponto em que compra o primeiro ou primeiros imóveis, com plano, método e acompanhamento real."
+    ]
+  },
+  "faq": {
+    "title": "Perguntas Frequentes (FAQ)",
+    "items": [
+      {
+        "q": "E se eu não tiver muito capital para começar?",
+        "a": "É a dúvida mais comum de quem nos procura — e a resposta é: provavelmente tem mais opções do que pensa.\n\nNo PII360 ensinamos várias estratégias adaptadas a diferentes níveis de capital. Para quem tem capital reduzido, abordamos em detalhe a cedência de posição contratual e flipping de contratos — estratégias em que pode fazer negócios imobiliários sem chegar a comprar o imóvel, com um investimento inicial a partir de cerca de 2.000€ ou menos.\n\nPara quem tem mais capital disponível, ensinamos como estruturar financiamento bancário e como entrar em negócios maiores através de financiamento com sócios.\n\nO objetivo do PII360 é dar-lhe método para investir com o capital que tem hoje — e fazer crescer esse capital de forma sustentada."
+      },
+      {
+        "q": "O programa dura quanto tempo?",
+        "a": "O programa dura 360 dias. Tem acesso a todo o material durante esse período, sendo que o mesmo é retirado no final do programa. Existe material que é descarregável – esse naturalmente poderá ficar na sua posse mesmo depois do programa terminar."
+      },
+      {
+        "q": "Porquê 12 meses (~360 dias)?",
+        "a": "É uma janela de tempo adequada para conhecer o método, passo por passo, e o colocar em prática. Uma coisa é ouvir teoria, outra é colocar essa teoria em prática. Garantindo 12 meses de acompanhamento é o tempo perfeito para começar de facto a fazer investimentos de forma otimizada e mais segura."
+      },
+      {
+        "q": "E qual é a diferença do PII360 para o PII30?",
+        "a": "São inúmeras. O PII30 dura 30 dias / 4 semanas e serve para os alunos colocarem um pé no investimento imobiliário. O PII360 dura um ano inteiro e tem o objetivo de colocar os alunos a investir em imobiliário num passo a passo concreto e replicável."
+      },
+      {
+        "q": "Qual é a diferença para o Nível 1?",
+        "a": "Este programa contém o Nível 1 e uma série de coisas adicionais: 12 LIVES mensais, advising por 12 meses (acompanhamento por um membro da ArrowPlus), e conteúdo extra exclusivo (minutas de contratos, calculadoras/planilhas e vídeos específicos)."
+      },
+      {
+        "q": "Ao invés do PII360 posso adquirir apenas o Nível 1?",
+        "a": "Pode. Porém, não terá acompanhamento enquanto estiver a fazer o Nível 1, nem acesso a material exclusivo. Ainda assim, consideramos que o PII360 é um investimento muito melhor que o Nível 1."
+      },
+      {
+        "q": "O PII360 é um programa prático?",
+        "a": "Sim, sem dúvida. As aulas são essencialmente práticas (ou teórico-práticas) e o programa está desenhado para o aluno aplicar esses conhecimentos de forma prática."
+      },
+      {
+        "q": "O programa é em direto?",
+        "a": "As aulas do curso são pré-gravadas, para não correr o risco de perder as mesmas — pode vê-las quantas vezes quiser, ao seu ritmo, durante os 360 dias. As 12 LIVEs do programa são ao vivo, mas durante os 360 dias poderá ver o replay das mesmas!"
+      },
+      {
+        "q": "Como acedo ao conteúdo? Posso partilhar o meu acesso?",
+        "a": "Não. O nosso sistema deteta acessos por IP e caso existam acessos de vários pontos é possível que a conta seja banida. Ser-lhe-á enviada toda a informação depois de se registrar e confirmar a sua inscrição."
+      },
+      {
+        "q": "E se tiver dúvidas?",
+        "a": "Para questões logísticas, a nossa equipa está disponível em geral@arrowplus.pt. Para questões sobre o programa, pode contactar a ArrowPlus via WhatsApp – número 928 060 052."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Tem alguma dúvida? A equipa ArrowPlus esclarece!",
+    "team": [
+      { "photo": "assets/team-1.jpg", "name": "Equipa ArrowPlus" },
+      { "photo": "assets/team-2.jpg", "name": "Equipa ArrowPlus" }
+    ],
+    "email": "geral@arrowplus.pt",
+    "whatsapp": "+351 928 060 052",
+    "whatsappNumber": "351928060052"
+  },
+  "pricing": {
+    "ctaTitle": "Pronto para começar com o PII360?",
+    "ctaSubtitle": "Se quer comprar o seu primeiro imóvel de investimento — ou ainda não fez negócios à altura do que pretende — com método, plano executável e acompanhamento real durante 12 meses, este é o passo certo para si.",
+    "originalPriceMultiplier": 1.54,
+    "installments": "Ou até 12 prestações sem juros",
+    "ctaLabel": "Quero entrar no PII360",
+    "benefits": [
+      "Curso nível 1 (versão 3.0) completo em vídeo, pré-gravado",
+      "Sessões práticas mensais ao vivo com Artur Mariano",
+      "Advisor pessoal durante 12 meses",
+      "Minutas de contratos, calculadoras e conteúdo extra"
+    ]
+  }
+}
