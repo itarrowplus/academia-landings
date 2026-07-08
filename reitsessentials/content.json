@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "template": "reitessentials",
+    "title": "REIT Essentials® — O kit essencial para começar a investir"
+  },
+  "theme": {
+    "primaryColor": "#4C6B3C",
+    "bgDark": "#333333",
+    "bgLight": "#F7F7F7",
+    "darkCard": "#FFFFFF",
+    "darkCardBorder": "#E5E7EB",
+    "accentColor": "#C7B78B"
+  },
+  "logo": "assets/reit-essentials-logo.png",
+  "hero": {
+    "headline": "O kit essencial para começar a investir em REITs de forma simples – <mark>num dia!</mark>",
+    "subheadline": "Aprenda como funcionam os REITs – o imobiliário cotado em bolsa – como comprar o seu primeiro REIT e receber dividendos em 30 ou 90 dias — mesmo começando do zero e investindo apenas 50€ a 100€ por mês",
+    "videoUrl": null,
+    "videoThumbnail": null,
+    "ctaLabel": "Quero comprar o meu primeiro REIT",
+    "stats": [
+      { "value": "10.000+", "label": "Alunos na ArrowPlus" },
+      { "value": "1 dia", "label": "Para começar a investir" },
+      { "value": "97€", "label": "Investimento único" }
+    ]
+  },
+  "whatIs": {
+    "title": "Com este kit, vai aprender entre outras coisas, a:",
+    "points": [
+      "<b>Perceber exatamente o que são REITs:</b> Entenda como funcionam os REITs de uma forma muito simples, sem linguagem financeira complexa.",
+      "<b>Entender como os dividendos são gerados:</b> Saiba como os dividendos chegam até si e como podem trabalhar a seu favor ao longo do tempo.",
+      "<b>Identificar os principais riscos:</b> Conheça os riscos dos REITs e saiba como se proteger neste tipo de investimentos.",
+      "<b>Criar um plano prático:</b> Monte o seu plano e compre o seu primeiro REIT, mesmo começando com pouco dinheiro."
+    ],
+    "quote": "Tudo desenhado para ser consumido num dia — sem excesso de teoria."
+  },
+  "whatContains": {
+    "title": "O que inclui o REIT Essentials®",
+    "items": [
+      {
+        "title": "Mini-curso \"O essencial dos REITs e como investir neles\"",
+        "desc": "Formação intensiva (90 minutos), direta ao ponto, onde vai ganhar clareza total sobre o contexto português dos investimentos, o que são REITs, e o seu plano prático de ação."
+      },
+      {
+        "title": "A Cábula Dourada (PDF)",
+        "desc": "Um resumo prático e estruturado do mundo dos REITs, baseado no próximo livro do Doutor Artur Mariano. Ideal para consulta rápida."
+      },
+      {
+        "title": "Último episódio do REIT do Mês",
+        "desc": "Acesso ao último episódio completo de análise de um REIT real. Veja como um profissional analisa REITs — sem perder horas."
+      },
+      {
+        "title": "Masterclass: A Verdade Sobre a Segurança Social",
+        "desc": "Uma aula clara, com matemática simples, que mostra porque é essencial ter um plano alternativo — e porque os REITs são um dos melhores veículos para isso."
+      }
+    ]
+  },
+  "curriculum": null,
+  "forWho": {
+    "title": "Este kit é para si?",
+    "yes": [
+      "Quer começar a investir em imobiliário sem comprar casas e sem sair de casa",
+      "Valoriza estrutura, método e decisões racionais",
+      "Tem pouco tempo e não quer estudar tudo do zero",
+      "Quer ter critério ao investir e não \"arriscar para ver o que dá\"",
+      "Quer começar a investir rapidamente"
+    ],
+    "no": [
+      "Não valoriza a sua vida e estabilidade financeiras",
+      "Procura ganhos rápidos ou promessas fáceis",
+      "Não está disposto a aprender o mínimo para decidir bem",
+      "Já investe em REITs com método avançado e acompanhamento profissional"
+    ]
+  },
+  "outcomes": {
+    "title": "O valor que pagar hoje será totalmente descontado se decidir entrar no nosso programa mais avançado",
+    "items": [
+      { "highlight": "O programa completo", "rest": "\"Como Investir em REITs\" (CIR)" }
+    ],
+    "promise": "Ou seja: este kit não é um custo extra, é o seu <b>primeiro passo lógico</b> com esta garantia."
+  },
+  "costOfNotStarting": {
+    "title": "Quanto custa não começar?",
+    "items": [
+      {
+        "icon": "🕐",
+        "title": "Um ano de indecisão",
+        "desc": "Custa tempo e fica mais pobre por causa da inflação"
+      },
+      {
+        "icon": "📉",
+        "title": "Um erro básico ao investir",
+        "desc": "Pode custar centenas ou milhares de euros"
+      },
+      {
+        "icon": "⚠️",
+        "title": "Informação errada",
+        "desc": "Custa muito mais do que 194€ / 97€"
+      }
+    ],
+    "tagline": "Este kit existe para evitar tudo isso."
+  },
+  "bio": {
+    "name": "Artur Mariano",
+    "photo": "assets/artur-mariano.png",
+    "paragraphs": [
+      "Invisto em imobiliário físico há mais de 10 anos e em REITs há quase duas décadas.",
+      "Ao longo desse percurso e ao ensinar pessoas a investir em imóveis físicos percebi uma verdade incómoda: a maioria das pessoas não precisa de comprar casas para investir em imobiliário – precisa de algo mais simples, flexível e ajustado à sua condição financeira.",
+      "Os REITs permitem exatamente isso: investir em imobiliário sem bancos, sem créditos, sem dores de cabeça — e, em muitos casos, com resultados tão bons (ou melhores) do que o imobiliário tradicional.",
+      "Nos últimos anos, foquei-me em transformar conhecimento complexo em processos simples, replicáveis e executáveis por pessoas normais.",
+      "Vi muitas pessoas inteligentes, trabalhadoras, com vontade de investir… mas bloqueadas por excesso de informação, medo de errar e falta de um caminho claro. Por ver tanto este padrão, criei o REIT Essentials®."
+    ]
+  },
+  "faq": null,
+  "contact": {
+    "title": "Tem alguma dúvida? A equipa ArrowPlus esclarece!",
+    "team": [
+      { "photo": "assets/arrowplus-certifications.png", "name": "Equipa ArrowPlus" }
+    ],
+    "email": "geral@arrowplus.pt",
+    "whatsapp": "+351 928 060 052",
+    "whatsappNumber": "351928060052"
+  },
+  "pricing": {
+    "ctaTitle": "Pronto para começar a investir em REITs?",
+    "ctaSubtitle": "Se quer aprender como funcionam os REITs, montar o seu plano prático e receber dividendos em 30 ou 90 dias — mesmo começando do zero e investindo apenas 50€ a 100€ por mês, este é o passo certo para si.",
+    "originalPriceMultiplier": 2,
+    "installments": "Investimento único",
+    "ctaLabel": "Quero comprar o meu primeiro REIT",
+    "benefits": [
+      "Mini-curso completo em vídeo",
+      "Cábula Dourada (PDF)",
+      "REIT do Mês — análise prática",
+      "Masterclass sobre reforma",
+      "Valor descontado no programa CIR"
+    ]
+  }
+}
