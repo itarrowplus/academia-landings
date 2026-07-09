@@ -62,11 +62,13 @@ academia-landings/
     "title": "Nome do curso — Subtítulo"   ← OBRIGATÓRIO — aparece no separador do browser
   },
   "theme": {
-    "primaryColor": "#F5A623",             ← OBRIGATÓRIO — cor principal (botões, títulos)
+    "primaryColor": "#F5A623",             ← OBRIGATÓRIO — cor principal
     "bgDark": "#0D0D0D",                   ← OBRIGATÓRIO — fundo das secções escuras
     "bgLight": "#FFFFFF",                  ← OBRIGATÓRIO — fundo das secções claras
     "darkCard": "#1A1A1A",                 ← OBRIGATÓRIO — fundo dos cards
-    "darkCardBorder": "#2A2A2A"            ← OBRIGATÓRIO — bordas dos cards
+    "darkCardBorder": "#2A2A2A",           ← OBRIGATÓRIO — bordas dos cards
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap", ← OPCIONAL — para importar fonte do Google Fonts
+    "fontFamily": "'Outfit', sans-serif"   ← OPCIONAL — para aplicar a fonte importada
   },
   "logo": "assets/logo.png",              ← OBRIGATÓRIO — caminho relativo à pasta do nicho
   "hero": {
@@ -217,22 +219,24 @@ O papel do agente é **mapear esse conteúdo para a estrutura correcta do `conte
 
 O template visual renderiza secções fixas com base nos campos do `content.json`:
 
-| Campo | Secção na página | Comportamento se ausente |
+| Campo | Secção na página | Comportamento se ausente (`null`) |
 |---|---|---|
-| `meta` | Metadados (browser) | ❌ Sempre obrigatório |
-| `theme` | Cores globais | ❌ Sempre obrigatório |
-| `logo` | Logo no topo | ❌ Sempre obrigatório |
-| `hero` | Abertura — headline, vídeo, stats, botão | ❌ Sempre obrigatório |
-| `whatIs` | "O que é?" — lista de pontos | ❌ Sempre obrigatório |
-| `whatContains` | "O que inclui?" — cards | ❌ Sempre obrigatório |
+| `meta` | Metadados (browser) | ❌ Obrigatório para a aba |
+| `theme` | Cores globais e fontes | ❌ Obrigatório para design |
+| `logo` | Logo no topo | ✅ Omitido se `null` |
+| `hero` | Abertura — headline, vídeo, stats, botão | ✅ Omitido se `null` |
+| `whatIs` | "O que é?" — lista de pontos | ✅ Omitido se `null` |
+| `whatContains` | "O que inclui?" — cards | ✅ Omitido se `null` |
 | `curriculum` | Módulos e aulas | ✅ Omitido se `null` |
-| `forWho` | "É para si?" — SIM / NÃO | ❌ Sempre obrigatório |
-| `outcomes` | Resultados numerados | ❌ Sempre obrigatório |
-| `costOfNotStarting` | Custo de não agir | ❌ Sempre obrigatório |
-| `bio` | Bio do instrutor | ❌ Sempre obrigatório |
+| `forWho` | "É para si?" — SIM / NÃO | ✅ Omitido se `null` |
+| `outcomes` | Resultados numerados | ✅ Omitido se `null` |
+| `costOfNotStarting` | Custo de não agir | ✅ Omitido se `null` |
+| `bio` | Bio do instrutor | ✅ Omitido se `null` |
 | `faq` | Accordion de perguntas | ✅ Omitido se `null` |
-| `contact` | Email e WhatsApp | ❌ Sempre obrigatório |
-| `pricing` | Secção de preço + CTA final | ❌ Sempre obrigatório |
+| `contact` | Email e WhatsApp | ✅ Omitido se `null` |
+| `pricing` | Secção de preço + CTA final | ✅ Omitido se `null` |
+
+> **NOTA IMPORTANTE:** O template é 100% dinâmico. **QUALQUER secção pode ser definida como `null` ou simplesmente omitida** se não existir no conteúdo fornecido para aquele nicho (ex: um nicho pode não ter `faq`, outro pode não ter `curriculum` ou `costOfNotStarting`). Além disso, deves sempre configurar a fonte (`fontUrl` e `fontFamily`) se o cliente pedir ou se o nicho de referência tiver uma fonte distinta.
 
 ---
 
