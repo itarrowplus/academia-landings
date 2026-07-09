@@ -55,8 +55,6 @@ academia-landings/
 
 ## Estrutura completa do content.json
 
-Cada campo está marcado como **obrigatório** ou **opcional** (pode ser `null`).
-
 ```json
 {
   "meta": {
@@ -72,70 +70,102 @@ Cada campo está marcado como **obrigatório** ou **opcional** (pode ser `null`)
   },
   "logo": "assets/logo.png",              ← OBRIGATÓRIO — caminho relativo à pasta do nicho
   "hero": {
-    "headline": "Frase principal...",      ← OBRIGATÓRIO
-    "subheadline": "Para quem é...",       ← OBRIGATÓRIO
-    "videoUrl": null,                      ← OPCIONAL — URL do vídeo (YouTube embed ou null)
+    "headline": "...",                     ← OBRIGATÓRIO
+    "subheadline": "...",                  ← OBRIGATÓRIO
+    "videoUrl": null,                      ← OPCIONAL — URL do vídeo ou null
     "videoThumbnail": null,                ← OPCIONAL — imagem de capa do vídeo ou null
-    "ctaLabel": "Quero entrar",            ← OBRIGATÓRIO — texto do botão
-    "stats": [                             ← OBRIGATÓRIO — 2 a 3 estatísticas de credibilidade
+    "ctaLabel": "...",                     ← OBRIGATÓRIO — texto do botão
+    "stats": [                             ← OBRIGATÓRIO — 2 a 3 estatísticas
       { "value": "10.000+", "label": "Alunos na ArrowPlus" }
     ]
   },
   "whatIs": {
-    "title": "O que é o [nome]?",          ← OBRIGATÓRIO
-    "points": ["ponto 1", "ponto 2"],      ← OBRIGATÓRIO — 2 a 4 pontos explicativos
-    "quote": "Frase de impacto"            ← OPCIONAL — citação ou tagline final
+    "title": "...",                        ← OBRIGATÓRIO
+    "points": ["...", "..."],              ← OBRIGATÓRIO — array de strings
+    "quote": "..."                         ← OPCIONAL — pode ser omitido ou null
   },
   "whatContains": {
-    "title": "O que inclui",               ← OBRIGATÓRIO
-    "items": [                             ← OBRIGATÓRIO — 3 a 6 itens do que está incluído
-      { "title": "Nome do item", "desc": "Descrição breve" }
+    "title": "...",                        ← OBRIGATÓRIO
+    "items": [                             ← OBRIGATÓRIO
+      { "title": "...", "desc": "..." }
     ]
   },
-  "curriculum": null,                     ← OPCIONAL — null se não houver módulos estruturados
+  "curriculum": null,                     ← OPCIONAL — null se não existir, ou ver estrutura abaixo
   "forWho": {
-    "title": "Este curso é para si?",      ← OBRIGATÓRIO
-    "yes": ["item 1", "item 2"],           ← OBRIGATÓRIO — 4 a 6 perfis de cliente ideal
-    "no": ["item 1", "item 2"]             ← OBRIGATÓRIO — 3 a 5 perfis de quem NÃO deve comprar
+    "title": "...",                        ← OBRIGATÓRIO
+    "yes": ["...", "..."],                 ← OBRIGATÓRIO — array de strings
+    "no": ["...", "..."]                   ← OBRIGATÓRIO — array de strings
   },
   "outcomes": {
-    "title": "O que vai conseguir",        ← OBRIGATÓRIO
-    "items": [                             ← OBRIGATÓRIO — resultados concretos (3 a 5)
-      { "highlight": "palavra em destaque", "rest": "resto da frase" }
+    "title": "...",                        ← OBRIGATÓRIO
+    "items": [                             ← OBRIGATÓRIO
+      { "highlight": "...", "rest": "..." }
     ],
-    "promise": "Frase de garantia"         ← OBRIGATÓRIO — pode usar <b>negrito</b>
+    "promise": "..."                       ← OBRIGATÓRIO — pode usar <b>negrito</b>
   },
   "costOfNotStarting": {
-    "title": "Quanto custa não começar?",  ← OBRIGATÓRIO
-    "items": [                             ← OBRIGATÓRIO — 3 consequências de não agir
-      { "icon": "🕐", "title": "Título", "desc": "Descrição" }
+    "title": "...",                        ← OBRIGATÓRIO
+    "items": [                             ← OBRIGATÓRIO — 3 cards
+      { "icon": "🕐", "title": "...", "desc": "..." }
     ],
-    "tagline": "Frase de fechamento"       ← OBRIGATÓRIO
+    "tagline": "..."                       ← OBRIGATÓRIO
   },
   "bio": {
-    "name": "Nome do instrutor",           ← OBRIGATÓRIO
-    "photo": "assets/foto.jpg",            ← OBRIGATÓRIO — caminho relativo
-    "paragraphs": ["parágrafo 1", "..."]   ← OBRIGATÓRIO — 3 a 5 parágrafos de bio
+    "name": "...",                         ← OBRIGATÓRIO
+    "photo": "assets/foto.jpg",            ← OBRIGATÓRIO
+    "paragraphs": ["...", "..."]           ← OBRIGATÓRIO — array de parágrafos
   },
-  "faq": null,                            ← OPCIONAL — null se não houver FAQ, ou:
+  "faq": null,                            ← OPCIONAL — null se não existir, ou ver estrutura abaixo
   "contact": {
-    "title": "Tem alguma dúvida?",         ← OBRIGATÓRIO
-    "team": [                              ← OBRIGATÓRIO — 1 a 3 membros da equipa
-      { "photo": "assets/foto.jpg", "name": "Nome" }
+    "title": "...",                        ← OBRIGATÓRIO
+    "team": [                              ← OBRIGATÓRIO
+      { "photo": "assets/foto.jpg", "name": "..." }
     ],
     "email": "geral@arrowplus.pt",         ← OBRIGATÓRIO
     "whatsapp": "+351 928 060 052",        ← OBRIGATÓRIO — formato de exibição
-    "whatsappNumber": "351928060052"       ← OBRIGATÓRIO — só números, sem espaços
+    "whatsappNumber": "351928060052"       ← OBRIGATÓRIO — só dígitos, sem espaços ou +
   },
   "pricing": {
-    "ctaTitle": "Título da secção de preço",   ← OBRIGATÓRIO
-    "ctaSubtitle": "Subtítulo explicativo",    ← OBRIGATÓRIO
-    "originalPriceMultiplier": 1.54,           ← OBRIGATÓRIO — multiplicador do preço riscado
-    "installments": "ou 3x de 99,67€",         ← OBRIGATÓRIO — texto das prestações
-    "ctaLabel": "Quero começar agora",          ← OBRIGATÓRIO — texto do botão final
-    "benefits": ["benefício 1", "benefício 2"] ← OBRIGATÓRIO — 4 a 7 itens incluídos
+    "ctaTitle": "...",                     ← OBRIGATÓRIO
+    "ctaSubtitle": "...",                  ← OBRIGATÓRIO
+    "originalPriceMultiplier": 1.54,       ← OBRIGATÓRIO — ex: 1.54 = preço riscado é 54% acima
+    "installments": "...",                 ← OBRIGATÓRIO — ex: "ou 3x de 99,67€"
+    "ctaLabel": "...",                     ← OBRIGATÓRIO — texto do botão final
+    "benefits": ["...", "..."]             ← OBRIGATÓRIO — array de strings
   }
 }
+```
+
+### Estrutura do `curriculum` (quando não é null)
+```json
+{
+  "title": "...",
+  "modules": [
+    {
+      "number": "Módulo 01",
+      "title": "Nome do módulo",
+      "lessons": [
+        { "title": "Nome da aula", "duration": "12 min" }
+      ]
+    }
+  ]
+}
+```
+
+### Estrutura do `faq` (quando não é null)
+```json
+{
+  "title": "Perguntas Frequentes",
+  "items": [
+    { "q": "Pergunta?", "a": "Resposta." }
+  ]
+}
+```
+
+### Como funciona `outcomes.items`
+Cada item é renderizado na página como: *"Vai ter um **[highlight]** [rest]"*
+```json
+{ "highlight": "palavra em destaque", "rest": "resto da frase" }
 ```
 
 ---
@@ -144,12 +174,14 @@ Cada campo está marcado como **obrigatório** ou **opcional** (pode ser `null`)
 
 Nos campos de texto podes usar HTML inline básico:
 
-| Formatação | Código | Resultado |
-|---|---|---|
-| Negrito | `<b>palavra</b>` | **palavra** |
-| Itálico | `<i>palavra</i>` | *palavra* |
-| Destaque amarelo | `<mark>palavra</mark>` | destaque |
-| Quebra de linha | `\n` | nova linha (usado nas FAQs) |
+| Formatação | Código |
+|---|---|
+| Negrito | `<b>palavra</b>` |
+| Itálico | `<i>palavra</i>` |
+| Destaque | `<mark>palavra</mark>` |
+| Quebra de linha | `\n` |
+
+**Não usar Markdown** (`**negrito**`, `## título`) — não é renderizado.
 
 ---
 
@@ -163,115 +195,65 @@ Nos campos de texto podes usar HTML inline básico:
 
 ---
 
----
-
 # 🤖 INSTRUÇÕES PARA O AGENTE IA
 
-> Esta secção destina-se ao assistente de IA (Antigravity). Quando o cliente pede para criar ou editar uma landing page, o agente deve ler estas instruções antes de escrever qualquer conteúdo.
+> Esta secção destina-se ao assistente de IA (Antigravity). Ler sempre antes de criar ou editar qualquer `content.json`.
 
 ---
 
-## ANTES DE COMEÇAR
+## Princípio fundamental
 
-1. **Lê sempre este README na íntegra** antes de criar ou editar qualquer `content.json`
-2. **Confirma o nome da pasta** que o cliente quer criar/editar — esse nome vai para `meta.template`
-3. **Pede ao cliente o máximo de informação** antes de inventar: preço, nome do curso, público-alvo, bio do instrutor, o que está incluído, garantias
-4. **Se o cliente fornecer material de referência** (screenshots, URL, PDF, texto), usa-o como base — não inventes conteúdo que não foi fornecido
-5. **Nunca inventes o preço** — se não for fornecido, usa `null` nos campos de preço
+**O conteúdo é sempre fornecido pelo cliente — nunca inventado.** O material de origem pode ser:
+- Screenshots do site ou landing page real do nicho
+- Texto copiado diretamente pelo cliente
+- Ficheiros na pasta `referencia-gits/` (código ou repositório do nicho original)
+- Instruções directas do cliente
 
----
-
-## REGRAS DE CONTEÚDO
-
-### Língua e tom
-- Escreve sempre em **Português de Portugal** (não brasileiro)
-- Trata o leitor por **"si"** e **"seu/sua"** — nunca "você" ou "seu/sua" em estilo brasileiro
-- Tom: **profissional mas acessível** — como um consultor sénior a falar com um cliente adulto
-- Evita superlativos vazios: ~~"incrível"~~, ~~"fantástico"~~, ~~"o melhor do mercado"~~
-- Usa linguagem de **transformação e resultados**, não de features
-
-### Headline do hero
-- Deve conter uma **promessa concreta e específica** (o que o cliente vai conseguir)
-- Idealmente menciona um **prazo ou condição** ("em 360 dias", "sem sair de casa")
-- Máximo 2 frases
-- Podes usar `<mark>texto</mark>` para destacar a parte mais importante
-- ❌ Mau: "O melhor curso de investimento imobiliário"
-- ✅ Bom: "Compre o seu primeiro imóvel para investimento nos próximos 360 dias com segurança, aplicando a minha fórmula passo por passo"
-
-### Secção forWho (É para si?)
-- **SIM** — descreve o cliente ideal com especificidade: situação actual, motivações, limitações
-- **NÃO** — inclui sempre quem procura resultados rápidos sem esforço, e quem já domina o tema
-- Cada item deve ser uma frase completa, não só uma palavra
-- ❌ Mau: `"Iniciantes"`
-- ✅ Bom: `"Quer começar a investir mas não sabe por onde começar"`
-
-### Bio do instrutor
-- Deve seguir um **arco narrativo**: experiência → problema que viu no mercado → solução que criou
-- 3 a 5 parágrafos
-- Inclui credenciais concretas (anos de experiência, número de alunos, resultados)
-- Termina com a razão pessoal de ter criado este produto
-
-### FAQ
-- Se o cliente fornece FAQs, usa-as. Se não, cria 5 a 8 perguntas baseadas nas **objecções mais comuns** de compra:
-  - Quanto tempo tenho de acesso?
-  - É certificado?
-  - E se não gostar?
-  - Preciso de conhecimentos prévios?
-  - Como funciona o acesso?
-  - É adequado para a minha situação?
-- Respostas directas, sem rodeios, max 3 frases cada
-
-### costOfNotStarting (Custo de não começar)
-- 3 itens que descrevem consequências **reais e concretas** de não tomar acção
-- Usa emojis relevantes no campo `icon`
-- Evita culpabilizar — o tom é de urgência empática, não pressão
+O papel do agente é **mapear esse conteúdo para a estrutura correcta do `content.json`**, respeitando a arquitectura do template.
 
 ---
 
-## O QUE NUNCA FAZER
+## Arquitectura do template
 
-- ❌ Usar `lorem ipsum` ou texto de placeholder
-- ❌ Inventar preços, datas, estatísticas ou credenciais
-- ❌ Omitir campos obrigatórios (ver lista acima) — se não tiveres info, pede ao cliente
-- ❌ Usar `markdown` dentro de campos JSON (ex: `**negrito**`) — usa HTML: `<b>negrito</b>`
-- ❌ Usar aspas duplas dentro de strings JSON sem escapar: usa `\"` ou reformula a frase
-- ❌ Deixar o campo `meta.template` diferente do nome da pasta
-- ❌ Criar campos que não existem na estrutura — o template React não os vai renderizar
-- ❌ Usar nomes de ficheiros de imagens que não existem na pasta `assets/`
+O template visual renderiza secções fixas com base nos campos do `content.json`:
 
----
-
-## CHECKLIST ANTES DE FAZER COMMIT
-
-- [ ] `meta.template` é igual ao nome da pasta
-- [ ] Todos os campos obrigatórios estão preenchidos (ou com `null` se opcionais)
-- [ ] O JSON é válido (sem vírgulas a mais, sem aspas por fechar)
-- [ ] Não há texto em Português do Brasil
-- [ ] Os caminhos das imagens em `assets/` são ficheiros que realmente existem
-- [ ] Os campos `whatsapp` e `whatsappNumber` estão coerentes (mesmo número, formatos diferentes)
-- [ ] O `originalPriceMultiplier` faz sentido (ex: `1.54` → preço riscado é 54% acima do real)
+| Campo | Secção na página | Comportamento se ausente |
+|---|---|---|
+| `meta` | Metadados (browser) | ❌ Sempre obrigatório |
+| `theme` | Cores globais | ❌ Sempre obrigatório |
+| `logo` | Logo no topo | ❌ Sempre obrigatório |
+| `hero` | Abertura — headline, vídeo, stats, botão | ❌ Sempre obrigatório |
+| `whatIs` | "O que é?" — lista de pontos | ❌ Sempre obrigatório |
+| `whatContains` | "O que inclui?" — cards | ❌ Sempre obrigatório |
+| `curriculum` | Módulos e aulas | ✅ Omitido se `null` |
+| `forWho` | "É para si?" — SIM / NÃO | ❌ Sempre obrigatório |
+| `outcomes` | Resultados numerados | ❌ Sempre obrigatório |
+| `costOfNotStarting` | Custo de não agir | ❌ Sempre obrigatório |
+| `bio` | Bio do instrutor | ❌ Sempre obrigatório |
+| `faq` | Accordion de perguntas | ✅ Omitido se `null` |
+| `contact` | Email e WhatsApp | ❌ Sempre obrigatório |
+| `pricing` | Secção de preço + CTA final | ❌ Sempre obrigatório |
 
 ---
 
-## PROMPT SUGERIDO PARA O CLIENTE USAR
+## Regras técnicas obrigatórias
 
-Quando o cliente quiser criar ou editar uma landing page, deve usar este prompt base:
+1. **`meta.template` = nome exacto da pasta** (ex: pasta `cir` → `"template": "cir"`)
+2. **Não usar Markdown nas strings** — só HTML inline: `<b>`, `<i>`, `<mark>`
+3. **Aspas dentro de strings** → escapar com `\"` ou reformular a frase
+4. **Caminhos de imagens** → sempre relativos: `"assets/nome.jpg"` (nunca absolutos)
+5. **`whatsappNumber`** → só dígitos, sem `+`, espaços ou hífens: `"351928060052"`
+6. **Secções opcionais sem conteúdo** → definir como `null`, nunca como `{}` ou `[]`
+7. **Validar o JSON** antes de commitar — [jsonlint.com](https://jsonlint.com)
 
-```
-Lê as instruções no README do academia-landings antes de começar.
+---
 
-Quero [criar / editar] a landing page do nicho "[nome-da-pasta]".
+## Checklist antes de commitar
 
-Informações do curso:
-- Nome: [nome completo do curso]
-- Instrutor: [nome]
-- Preço: [valor em €]
-- Duração/acesso: [ex: 360 dias, acesso vitalício]
-- Público-alvo: [quem é o cliente ideal]
-- O que está incluído: [lista do que o aluno recebe]
-- Cor principal do branding: [código hex ou descrição]
-
-[Opcional] Material de referência: [cola aqui textos, ou menciona ficheiros na pasta referencia-gits/]
-
-[Se editar] Quero alterar especificamente: [descreve o que mudar]
-```
+- [ ] JSON válido (sem vírgulas a mais, sem strings abertas)
+- [ ] `meta.template` igual ao nome da pasta
+- [ ] Todos os campos obrigatórios preenchidos com conteúdo real (não strings vazias `""`)
+- [ ] Secções opcionais sem conteúdo definidas como `null`
+- [ ] Caminhos de imagens correspondem a ficheiros que existem em `assets/`
+- [ ] `whatsappNumber` sem caracteres especiais
+- [ ] Nenhum Markdown nas strings — só HTML inline
